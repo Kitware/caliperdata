@@ -183,6 +183,17 @@ releases:
       target: "_blank"
 
 # ==================================================
+# FUNDING ACKNOWLEDGEMENT
+# TODO: replace the placeholder paragraph with the approved statement.
+# ==================================================
+funding:
+  subheadline: Funding
+  headline: Acknowledgement
+  paragraphs:
+    - >-
+      [Placeholder: funding acknowledgement statement to be added.]
+
+# ==================================================
 # INQUIRY FORM
 # ==================================================
 inquiries:

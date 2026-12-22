@@ -1,0 +1,17 @@
+<section id="funding" class="py-20 md:py-28 bg-base-200">
+    <div class="site-container">
+        <div class="section-description">
+            {% if page.funding.subheadline %}
+            <p class="section-eyebrow">{{ page.funding.subheadline | escape }}</p>
+            {% endif %}
+            <h2 class="section-title">{{ page.funding.headline | escape }}</h2>
+            {% if page.funding.paragraphs %}
+            <div class="prose mt-7 max-w-none text-base-content/70">
+            {% for paragraph in page.funding.paragraphs %}
+                {{ paragraph | markdownify }}
+            {% endfor %}
+            </div>
+            {% endif %}
+        </div>
+    </div>
+</section>
