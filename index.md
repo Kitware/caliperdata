@@ -74,7 +74,7 @@ difference:
     - title: Clothing changes and a year between captures
       text: Both collections were designed to capture participants in two outfits, with 39 people returning for field recordings one year later.
     - title: Sensor profiles for controlled simulation
-      text: Camera profiles combine sensor specifications with modeling parameters for camera jitter, radial lens distortion, optical aberrations, and detector noise. These settings support controlled studies of imaging degradation and can be used to configure physics-based simulators like <a href="https://github.com/Kitware/pybsm" target=_blank">pybsm</a>.
+      text: Camera profiles combine sensor specifications with modeling parameters for camera jitter, radial lens distortion, optical aberrations, and detector noise. These settings support controlled studies of imaging degradation and can be used to configure physics-based simulators like <a href="https://github.com/Kitware/pybsm" target="_blank">pybsm</a>.
 
 # ==================================================
 # RELEASES
@@ -188,6 +188,27 @@ releases:
       icon: ri-github-line
       url: "https://github.com/Kitware/CALIPeR-Experiments"
       target: "_blank"
+
+# ==================================================
+# EXPLORE MORE FROM KITWARE
+# The logo and homepage link come from "organization" in _data/site.yml.
+# ==================================================
+explore:
+  subheadline: Explore further
+  headline: More from Kitware
+  items:
+    - title: Natural Robustness Toolkit (NRTK)
+      text: >-
+        Explore perturbations for training and test-time data augmentation, and for benchmarking model robustness, with Kitware's open source toolkit.
+      button:
+        label: Visit NRTK
+        url: "https://nrtk.readthedocs.io/en/stable/"
+    - title: Kitware expertise
+      text: >-
+        See Kitware's work across artificial intelligence, computer vision, scientific visualization and simulation, healthcare, and software and data solutions.
+      button:
+        label: All Areas of Expertise
+        url: "https://www.kitware.com/expertise/"
 
 # ==================================================
 # FUNDING ACKNOWLEDGEMENT

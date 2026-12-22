@@ -8,6 +8,11 @@ brand:
     src: "/assets/images/caliper-logo.png"
     alt: CALIPeR
 
+organization:
+  name: Kitware
+  logo: "/assets/images/kitware-logo.svg"
+  url: "https://www.kitware.com/"
+
 cta:
   download:
     label: Get the Data
@@ -30,3 +35,8 @@ navigation:
 footer:
   disclaimer: "" # Optional HTML notice
   organization: Kitware, Inc.
+  links:
+    - label: Explore Kitware's expertise
+      url: "https://www.kitware.com/expertise/"
+    - label: NRTK
+      url: "https://nrtk.readthedocs.io/en/stable/"
