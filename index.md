@@ -40,7 +40,8 @@ overview:
         <strong>The paper</strong> describes the dataset and evaluation protocols, reports baseline results, and explores ground-camera calibration and the use of simulated imagery for recognition research.
     buttons:
       - label: Read the paper
-        url: "#"
+        url: "https://openaccess.thecvf.com/content/WACV2027/html/Ravichandran_CALIPeR_Co-Temporal_Atmospheric_Long-range_Imagery_for_Person_Re-identification_WACV_2027_paper.html"
+        enabled: true
         target: _blank
         style: primary
 
@@ -280,17 +281,19 @@ inquiries:
 
 # ==================================================
 # CITATION
-# TODO: replace the placeholder BibTeX with the final paper citation.
 # ==================================================
 citation:
   subheadline: Citing this dataset
   headline: Reference the dataset paper
   text: If you use CALIPeR, please cite the paper below.
   bibtex: |
-    @misc{TODO,
-      author = {TODO},
-      title  = {TODO},
-      year   = {TODO}
+    @InProceedings{Ravichandran_2027_WACV,
+        author    = {Ravichandran, Bharadwaj and Hashemi, Connor and Collins, Roderic and Yellin, Florence and Anderson, Connor and RichardWebster, Brandon and Hoogs, Anthony and Fieldhouse, Keith and Hu, Brian and McCloskey, Scott},
+        title     = {CALIPeR: Co-Temporal Atmospheric Long-range Imagery for Person Re-identification},
+        booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+        month     = {January},
+        year      = {2027},
+        pages     = {3423-3433}
     }
 
 # ==================================================

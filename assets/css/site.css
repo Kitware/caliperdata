@@ -4797,6 +4797,9 @@
       }
     }
   }
+  .no-underline {
+    text-decoration-line: none;
+  }
   .overline {
     text-decoration-line: overline;
   }
