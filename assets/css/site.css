@@ -1304,6 +1304,17 @@
       --step-fg: var(--color-error-content);
     }
   }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border-width: 0;
+  }
   @layer daisyui.l1.l2.l3 {
     .select {
       position: relative;
@@ -1894,6 +1905,12 @@
   }
   .top-0 {
     top: 0px;
+  }
+  .top-3 {
+    top: calc(var(--spacing) * 3);
+  }
+  .right-3 {
+    right: calc(var(--spacing) * 3);
   }
   .bottom-0 {
     bottom: 0px;
@@ -2616,6 +2633,9 @@
   .mt-0\.5 {
     margin-top: calc(var(--spacing) * 0.5);
   }
+  .mt-1 {
+    margin-top: var(--spacing);
+  }
   .mt-2 {
     margin-top: calc(var(--spacing) * 2);
   }
@@ -3144,6 +3164,9 @@
   .gap-3 {
     gap: calc(var(--spacing) * 3);
   }
+  .gap-5 {
+    gap: calc(var(--spacing) * 5);
+  }
   .gap-6 {
     gap: calc(var(--spacing) * 6);
   }
@@ -3261,6 +3284,9 @@
   }
   .bg-neutral {
     background-color: var(--color-neutral);
+  }
+  .bg-primary {
+    background-color: var(--color-primary);
   }
   .bg-primary\/15 {
     background-color: var(--color-primary);
@@ -3380,6 +3406,9 @@
   }
   .pt-10 {
     padding-top: calc(var(--spacing) * 10);
+  }
+  .pr-16 {
+    padding-right: calc(var(--spacing) * 16);
   }
   .pb-10 {
     padding-bottom: calc(var(--spacing) * 10);
@@ -3747,6 +3776,15 @@
     }
     .sm\:grid-cols-2 {
       grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .sm\:flex-row {
+      flex-direction: row;
+    }
+    .sm\:items-center {
+      align-items: center;
+    }
+    .sm\:justify-between {
+      justify-content: space-between;
     }
   }
   @media (width >= 48rem) {

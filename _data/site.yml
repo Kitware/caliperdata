@@ -21,8 +21,8 @@ navigation:
     url: "#releases"
   - label: Contact
     url: "#inquiries"
-  #- label: Citation
-  #  url: "#citation"
+  - label: Citation
+    url: "#citation"
 footer:
   disclaimer: "" # Optional HTML notice
   organization: Kitware, Inc.

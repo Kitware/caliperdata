@@ -1,0 +1,13 @@
+<div class="mt-8 flex flex-col gap-5 bg-primary p-6 text-white sm:flex-row sm:items-center sm:justify-between">
+    <div>
+        <h3 class="font-bold">{{ page.contact.headline | escape }}</h3>
+        {% if page.contact.text %}
+        <p class="mt-1 text-sm">{{ page.contact.text | escape }}</p>
+        {% endif %}
+    </div>
+    {% if page.contact.button %}
+    <a class="btn btn-secondary btn-sm shrink-0 rounded-none" href="{{ page.contact.button.url | escape }}"{% if page.contact.button.target %} target="{{ page.contact.button.target | escape }}" rel="noopener"{% endif %}>
+        {{ page.contact.button.label | escape }}
+    </a>
+    {% endif %}
+</div>

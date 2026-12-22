@@ -250,4 +250,31 @@ inquiries:
         required: true
         width: full
 
+# ==================================================
+# CITATION
+# TODO: replace the placeholder BibTeX with the final paper citation.
+# ==================================================
+citation:
+  subheadline: Citing this dataset
+  headline: Reference the dataset paper
+  text: If you use CALIPeR, please cite the paper below.
+  bibtex: |
+    @misc{TODO,
+      author = {TODO},
+      title  = {TODO},
+      year   = {TODO}
+    }
+
+# ==================================================
+# CONTACT CALL TO ACTION
+# Displayed inside the citation section, below the BibTeX.
+# ==================================================
+contact:
+  headline: Questions, corrections, or collaboration?
+  text: Our team can help with access and research partnerships.
+  button:
+    label: Contact the team
+    url: "https://www.kitware.com/contact/"
+    target: _blank
+
 ---
