@@ -32,9 +32,15 @@
                         </div>
                         {% endif %}
                         {% if item.button %}
-                        <a class="btn btn-secondary btn-disabled cursor-not-allowed" href="{{ item.button.url | escape }}" {% if item.button.target %}target="{{ item.button.target | escape }}"{% endif %}>
+                        {% if item.button.enabled %}
+                        <a class="btn btn-secondary" href="{{ item.button.url | relative_url | escape }}" {% if item.button.target %}target="{{ item.button.target | escape }}"{% endif %}>
                             {{ item.button.text | escape }}
                         </a>
+                        {% else %}
+                        <a class="btn btn-secondary btn-disabled cursor-not-allowed" role="link" aria-disabled="true">
+                            {{ item.button.text | escape }}
+                        </a>
+                        {% endif %}
                         {% endif %}
                     </div>
                 </div>

@@ -78,6 +78,7 @@ difference:
 
 # ==================================================
 # RELEASES
+# Set "enabled: false" on a card's button to switch its Get Data link off.
 # ==================================================
 releases:
   subheadline: Data and Code Releases
@@ -92,12 +93,13 @@ releases:
       image:
         src: "/assets/images/ground_range-collect_1.png"
         alt: Image needed
-      metadata:
-        - icon: ri-time-line
-          text: "To be released"
+      # metadata:
+      #   - icon: ri-time-line
+      #     text: "To be released"
       button:
         text: Get Data
-        url: "#"
+        url: "/download/#ground-part-1"
+        enabled: true
         target: "_blank"
 
     - title: Ground Camera Data - Part 2
@@ -106,12 +108,13 @@ releases:
       image:
         src: "/assets/images/ground_range-collect_2.png"
         alt: Image needed
-      metadata:
-        - icon: ri-time-line
-          text: "To be released"
+      # metadata:
+      #   - icon: ri-time-line
+      #     text: "To be released"
       button:
         text: Get Data
-        url: "#"
+        url: "/download/#ground-part-2"
+        enabled: true
         target: "_blank"
 
     - title: Elevated Camera Data - Part 1
@@ -120,12 +123,13 @@ releases:
       image:
         src: "/assets/images/elevated-collect1.png"
         alt: Image needed
-      metadata:
-        - icon: ri-time-line
-          text: "To be released"
+      # metadata:
+      #   - icon: ri-time-line
+      #     text: "To be released"
       button:
         text: Get Data
-        url: "#"
+        url: "/download/#elevated-part-1"
+        enabled: true
         target: "_blank"
 
     - title: Elevated Camera Data - Part 2
@@ -134,12 +138,13 @@ releases:
       image:
         src: "/assets/images/elevated-collect2.png"
         alt: Image needed
-      metadata:
-        - icon: ri-time-line
-          text: "To be released"
+      # metadata:
+      #   - icon: ri-time-line
+      #     text: "To be released"
       button:
         text: Get Data
-        url: "#"
+        url: "/download/#elevated-part-2"
+        enabled: true
         target: "_blank"
 
     - title: Indoor Enrollment Data - Part 1
@@ -148,12 +153,13 @@ releases:
       image:
         src: "/assets/images/indoor_enrollment-collect_1.png"
         alt: Image needed
-      metadata:
-        - icon: ri-time-line
-          text: "To be released"
+      # metadata:
+      #   - icon: ri-time-line
+      #     text: "To be released"
       button:
         text: Get Data
-        url: "#"
+        url: "/download/#indoor-part-1"
+        enabled: true
         target: "_blank"
 
     - title: Indoor Enrollment Data - Part 2
@@ -162,12 +168,13 @@ releases:
       image:
         src: "/assets/images/indoor_enrollment-collect_2.png"
         alt: Image needed
-      metadata:
-        - icon: ri-time-line
-          text: "To be released"
+      # metadata:
+      #   - icon: ri-time-line
+      #     text: "To be released"
       button:
         text: Get Data
-        url: "#"
+        url: "/download/#indoor-part-2"
+        enabled: true
         target: "_blank"
   code:
     title: Paper Benchmark Code

@@ -1,5 +1,6 @@
 title: CALIPeR
-description: Site description
+# TODO: placeholder wording. Replace with the approved description (shown in browser tabs and search results).
+description: "[Placeholder] An open benchmark dataset for long-range person recognition"
 url: "https://caliperdata.org"
 baseurl: ""
 

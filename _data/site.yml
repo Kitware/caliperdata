@@ -9,6 +9,10 @@ brand:
     alt: CALIPeR
 
 cta:
+  download:
+    label: Get the Data
+    icon: ri-download-line
+    url: "/download/"
   button:
     label: Contact
     url: "#inquiries"
