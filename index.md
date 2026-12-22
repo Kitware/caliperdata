@@ -40,7 +40,8 @@ overview:
         <strong>The paper</strong> describes the dataset and evaluation protocols, reports baseline results, and explores ground-camera calibration and the use of simulated imagery for recognition research.
     buttons:
       - label: Read the paper
-        url: "#"
+        url: "https://openaccess.thecvf.com/content/WACV2027/html/Ravichandran_CALIPeR_Co-Temporal_Atmospheric_Long-range_Imagery_for_Person_Re-identification_WACV_2027_paper.html"
+        enabled: true
         target: _blank
         style: primary
 
@@ -74,10 +75,11 @@ difference:
     - title: Clothing changes and a year between captures
       text: Both collections were designed to capture participants in two outfits, with 39 people returning for field recordings one year later.
     - title: Sensor profiles for controlled simulation
-      text: Camera profiles combine sensor specifications with modeling parameters for camera jitter, radial lens distortion, optical aberrations, and detector noise. These settings support controlled studies of imaging degradation and can be used to configure physics-based simulators like <a href="https://github.com/Kitware/pybsm" target=_blank">pybsm</a>.
+      text: Camera profiles combine sensor specifications with modeling parameters for camera jitter, radial lens distortion, optical aberrations, and detector noise. These settings support controlled studies of imaging degradation and can be used to configure physics-based simulators like <a href="https://github.com/Kitware/pybsm" target="_blank">pybsm</a>.
 
 # ==================================================
 # RELEASES
+# Set "enabled: false" on a card's button to switch its Get Data link off.
 # ==================================================
 releases:
   subheadline: Data and Code Releases
@@ -92,12 +94,13 @@ releases:
       image:
         src: "/assets/images/ground_range-collect_1.png"
         alt: Image needed
-      metadata:
-        - icon: ri-time-line
-          text: "To be released"
+      # metadata:
+      #   - icon: ri-time-line
+      #     text: "To be released"
       button:
         text: Get Data
-        url: "#"
+        url: "/download/#ground-part-1"
+        enabled: true
         target: "_blank"
 
     - title: Ground Camera Data - Part 2
@@ -106,12 +109,13 @@ releases:
       image:
         src: "/assets/images/ground_range-collect_2.png"
         alt: Image needed
-      metadata:
-        - icon: ri-time-line
-          text: "To be released"
+      # metadata:
+      #   - icon: ri-time-line
+      #     text: "To be released"
       button:
         text: Get Data
-        url: "#"
+        url: "/download/#ground-part-2"
+        enabled: true
         target: "_blank"
 
     - title: Elevated Camera Data - Part 1
@@ -120,12 +124,13 @@ releases:
       image:
         src: "/assets/images/elevated-collect1.png"
         alt: Image needed
-      metadata:
-        - icon: ri-time-line
-          text: "To be released"
+      # metadata:
+      #   - icon: ri-time-line
+      #     text: "To be released"
       button:
         text: Get Data
-        url: "#"
+        url: "/download/#elevated-part-1"
+        enabled: true
         target: "_blank"
 
     - title: Elevated Camera Data - Part 2
@@ -134,12 +139,13 @@ releases:
       image:
         src: "/assets/images/elevated-collect2.png"
         alt: Image needed
-      metadata:
-        - icon: ri-time-line
-          text: "To be released"
+      # metadata:
+      #   - icon: ri-time-line
+      #     text: "To be released"
       button:
         text: Get Data
-        url: "#"
+        url: "/download/#elevated-part-2"
+        enabled: true
         target: "_blank"
 
     - title: Indoor Enrollment Data - Part 1
@@ -148,12 +154,13 @@ releases:
       image:
         src: "/assets/images/indoor_enrollment-collect_1.png"
         alt: Image needed
-      metadata:
-        - icon: ri-time-line
-          text: "To be released"
+      # metadata:
+      #   - icon: ri-time-line
+      #     text: "To be released"
       button:
         text: Get Data
-        url: "#"
+        url: "/download/#indoor-part-1"
+        enabled: true
         target: "_blank"
 
     - title: Indoor Enrollment Data - Part 2
@@ -162,12 +169,13 @@ releases:
       image:
         src: "/assets/images/indoor_enrollment-collect_2.png"
         alt: Image needed
-      metadata:
-        - icon: ri-time-line
-          text: "To be released"
+      # metadata:
+      #   - icon: ri-time-line
+      #     text: "To be released"
       button:
         text: Get Data
-        url: "#"
+        url: "/download/#indoor-part-2"
+        enabled: true
         target: "_blank"
   code:
     title: Paper Benchmark Code
@@ -181,6 +189,38 @@ releases:
       icon: ri-github-line
       url: "https://github.com/Kitware/CALIPeR-Experiments"
       target: "_blank"
+
+# ==================================================
+# EXPLORE MORE FROM KITWARE
+# The logo and homepage link come from "organization" in _data/site.yml.
+# ==================================================
+explore:
+  subheadline: Explore further
+  headline: More from Kitware
+  items:
+    - title: Natural Robustness Toolkit (NRTK)
+      text: >-
+        Explore perturbations for training and test-time data augmentation, and for benchmarking model robustness, with Kitware's open source toolkit.
+      button:
+        label: Visit NRTK
+        url: "https://nrtk.readthedocs.io/en/stable/"
+    - title: Kitware expertise
+      text: >-
+        See Kitware's work across artificial intelligence, computer vision, scientific visualization and simulation, healthcare, and software and data solutions.
+      button:
+        label: All Areas of Expertise
+        url: "https://www.kitware.com/expertise/"
+
+# ==================================================
+# FUNDING ACKNOWLEDGEMENT
+# TODO: replace the placeholder paragraph with the approved statement.
+# ==================================================
+funding:
+  subheadline: Funding
+  headline: Acknowledgement
+  paragraphs:
+    - >-
+      [Placeholder: funding acknowledgement statement to be added.]
 
 # ==================================================
 # INQUIRY FORM
@@ -238,5 +278,34 @@ inquiries:
         label: Inquiry
         required: true
         width: full
+
+# ==================================================
+# CITATION
+# ==================================================
+citation:
+  subheadline: Citing this dataset
+  headline: Reference the dataset paper
+  text: If you use CALIPeR, please cite the paper below.
+  bibtex: |
+    @InProceedings{Ravichandran_2027_WACV,
+        author    = {Ravichandran, Bharadwaj and Hashemi, Connor and Collins, Roderic and Yellin, Florence and Anderson, Connor and RichardWebster, Brandon and Hoogs, Anthony and Fieldhouse, Keith and Hu, Brian and McCloskey, Scott},
+        title     = {CALIPeR: Co-Temporal Atmospheric Long-range Imagery for Person Re-identification},
+        booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+        month     = {January},
+        year      = {2027},
+        pages     = {3423-3433}
+    }
+
+# ==================================================
+# CONTACT CALL TO ACTION
+# Displayed inside the citation section, below the BibTeX.
+# ==================================================
+contact:
+  headline: Questions, corrections, or collaboration?
+  text: Our team can help with access and research partnerships.
+  button:
+    label: Contact the team
+    url: "https://www.kitware.com/contact/"
+    target: _blank
 
 ---

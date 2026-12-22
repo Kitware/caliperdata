@@ -4,11 +4,20 @@ brand:
     # "src_reversed" is for light logo on dark hero
     # "src" is for dark logo on light hero
     # =============================================
-    src_reversed: ""
-    src: ""
+    src_reversed: "/assets/images/caliper-logo-ko.png"
+    src: "/assets/images/caliper-logo.png"
     alt: CALIPeR
 
+organization:
+  name: Kitware
+  logo: "/assets/images/kitware-logo.svg"
+  url: "https://www.kitware.com/"
+
 cta:
+  download:
+    label: Get the Data
+    icon: ri-download-line
+    url: "/download/"
   button:
     label: Contact
     url: "#inquiries"
@@ -21,8 +30,13 @@ navigation:
     url: "#releases"
   - label: Contact
     url: "#inquiries"
-  #- label: Citation
-  #  url: "#citation"
+  - label: Citation
+    url: "#citation"
 footer:
   disclaimer: "" # Optional HTML notice
   organization: Kitware, Inc.
+  links:
+    - label: Explore Kitware's expertise
+      url: "https://www.kitware.com/expertise/"
+    - label: NRTK
+      url: "https://nrtk.readthedocs.io/en/stable/"

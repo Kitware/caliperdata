@@ -1,0 +1,21 @@
+<section id="citation" class="py-20 md:py-28">
+    <div class="site-container">
+        {% if page.citation.subheadline %}
+        <p class="section-eyebrow">{{ page.citation.subheadline | escape }}</p>
+        {% endif %}
+        <h2 class="section-title">{{ page.citation.headline | escape }}</h2>
+        {% if page.citation.text %}
+        <p class="mt-5 max-w-2xl text-base-content/70">{{ page.citation.text | escape }}</p>
+        {% endif %}
+        {% if page.citation.bibtex %}
+        <div class="mt-8 flex items-start bg-base-200">
+            <pre class="min-w-0 flex-1 overflow-x-auto p-7 text-xs leading-6"><code data-copy-source>{{ page.citation.bibtex | strip | escape }}</code></pre>
+            <button type="button" class="btn btn-square btn-ghost btn-sm m-3 shrink-0" data-copy-button data-copy-success="Citation copied" title="Copy citation">
+                <i class="ri-file-copy-line text-lg" data-copy-icon aria-hidden="true"></i>
+                <span class="sr-only" data-copy-label aria-live="polite">Copy citation</span>
+            </button>
+        </div>
+        {% endif %}
+        {% if page.contact %}{% include contact.html %}{% endif %}
+    </div>
+</section>
